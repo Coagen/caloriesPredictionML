@@ -1,11 +1,29 @@
+# Virtual environments
 myenv/
 .venv/
 venv/
+env/
 
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
+# IDE
 .idea/
 .vscode/
 
+# Environment variables
 .env
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python build files
+build/
+dist/
+*.egg-info/
